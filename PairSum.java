@@ -4,24 +4,24 @@ public class PairSum {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        // Step 1: Ask user for array size
+        // Ask user for array size
         System.out.print("Enter number of elements: ");
         int size = input.nextInt();
 
-        // Step 2: Create array
+        //  Create array
         int[] array = new int[size];
 
-        // Step 3: Collect elements
+        //  Collect elements
         for (int i = 0; i < size; i++) {
             System.out.print("Enter element " + (i + 1) + ": ");
             array[i] = input.nextInt();
         }
 
-        // Step 4: Ask for target sum
+        //  Ask for target sum
         System.out.print("Enter target sum: ");
         int target = input.nextInt();
 
-        // Step 5: Brute force search
+        //  Brute force search
         boolean found = false;
         for (int i = 0; i < size; i++) {
             for (int j = i + 1; j < size; j++) {
@@ -35,7 +35,7 @@ public class PairSum {
             }
         }
 
-        // Step 6: If no pair exists
+        //  If no pair exists
         if (!found) {
             System.out.println("\nNo pair found with sum " + target);
         }
