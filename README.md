@@ -1,4 +1,4 @@
-# DCIT 204 – Lab 2: Interactive Array Algorithms
+e# DCIT 204 – Lab 2: Interactive Array Algorithms
 
 ## Objective
 
