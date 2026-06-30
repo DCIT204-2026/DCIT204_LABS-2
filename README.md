@@ -1,4 +1,4 @@
-# DCIT 204 – Lab 2: Interactive Array Algorithms
+#gorithms
 
 ## Objective
 
@@ -29,7 +29,7 @@ Write a Java program that finds the **largest value** in an array **and its inde
 
 ## Requirements
 
-Your program must:
+Your program must: DCIT 204 – Lab 2: Interactive Array Al
 
 1. Prompt the user to enter the number of elements in the array.
 2. Create an integer array of that size.
