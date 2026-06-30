@@ -56,7 +56,6 @@ public class PairSum {
         System.out.print("Enter the target sum: ");
         int target = input.nextInt();
 
-
         findPairSum(numbers, target);
 
         input.close();
