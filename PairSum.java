@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class PairSumBruteForce {
+public class PairSum{
 
     public static void main(String[] args) {
 

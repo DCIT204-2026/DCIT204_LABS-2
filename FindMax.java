@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class FindMaximum {
+public class FindMax{
 
     public static void main(String[] args) {
 
