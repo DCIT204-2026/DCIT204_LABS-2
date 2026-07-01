@@ -36,5 +36,6 @@ public static void main(String[] args) {
     } else {
         System.out.println("\nPair numbers are at indexes: " + Arrays.toString(pairSum(array, n, t)));
     }
+    input.close();
 
 }

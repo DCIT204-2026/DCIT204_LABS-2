@@ -24,4 +24,5 @@ public static void main(String[] args) {
         array[i - 1] = input.nextInt();
     }
     System.out.println("\nThe maximum value is: " + findMax(array, n));
+    input.close();
 }
