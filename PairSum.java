@@ -31,10 +31,13 @@ public static void main(String[] args) {
     }
 
     int[] res = pairSum(array, n, t);
+    System.out.println("\n<=================Search result=================>");
     if (res == null) {
-        System.out.println("\nNo combination will give you the targeted value!");
+        System.out.println("No combination will give you the targeted value!");
     } else {
-        System.out.println("\nPair numbers are at indexes: " + Arrays.toString(pairSum(array, n, t)));
+        System.out.println("The numbers of the pair are at indexes: " + Arrays.toString(pairSum(array, n, t)));
+        System.out.println("The values are: " + array[res[0]] + " and " + array[res[1]]);
+        System.out.println("And truly, we have: " + array[res[0]] + " + " + array[res[1]] + " = " + t);
     }
     input.close();
 
