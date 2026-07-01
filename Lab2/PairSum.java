@@ -1,47 +1,34 @@
-/**
- * DCIT 204 - Lab 2: Pair Sum (Brute Force)
- * Author: Issaka Sa-ad Timbilla
- * Student ID: 22410530
- *
- * Finds a pair of array elements whose sum equals
- * a target value using nested-loop brute force.
- * Time complexity: O(n^2).
- */
 import java.util.Scanner;
+
+// Lab 2 - PairSum
+// Student: Issaka Sa-ad Timbilla | ID: 22410530
 
 public class PairSum {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        // Ask for array size
-        System.out.print("Enter the number of elements in the array: ");
+        System.out.print("How many elements? ");
         int n = input.nextInt();
 
-        // Create the array
         int[] numbers = new int[n];
 
-        // Read each element from the user
-        System.out.println("Enter " + n + " integers, one per line:");
+        System.out.println("Enter " + n + " integers:");
         for (int i = 0; i < n; i++) {
-            System.out.print("Element [" + i + "]: ");
+            System.out.print("  [" + i + "]: ");
             numbers[i] = input.nextInt();
         }
 
-        // Ask for the target sum
-        System.out.print("Enter the target sum: ");
+        System.out.print("Target sum: ");
         int target = input.nextInt();
 
-        // Brute force search using nested loops
         boolean found = false;
 
-        for (int i = 0; i < n; i++) {
+        // check every pair using nested loops (brute force O(n^2))
+        for (int i = 0; i < n - 1; i++) {
             for (int j = i + 1; j < n; j++) {
                 if (numbers[i] + numbers[j] == target) {
-                    System.out.println("\n========== PAIR FOUND ==========");
-                    System.out.println("Indices : [" + i + ", " + j + "]");
-                    System.out.println("Values  : " + numbers[i] + ", " + numbers[j]);
-                    System.out.println("Equation: " + numbers[i] + " + " + numbers[j] + " = " + target);
-                    System.out.println("================================");
+                    System.out.println("\nPair found: " + numbers[i] + " + " + numbers[j] + " = " + target);
+                    System.out.println("Indices: [" + i + "] and [" + j + "]");
                     found = true;
                     break;
                 }
@@ -50,7 +37,7 @@ public class PairSum {
         }
 
         if (!found) {
-            System.out.println("\nNo pair in the array adds up to " + target + ".");
+            System.out.println("\nNo pair adds up to " + target + ".");
         }
 
         input.close();
