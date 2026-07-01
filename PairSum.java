@@ -36,7 +36,6 @@ public class PairSum {
                     System.out.println("Index 1 : " + i + "  -> Value: " + numbers[i]);
                     System.out.println("Index 2 : " + j + "  -> Value: " + numbers[j]);
                     System.out.println("Equation: " + numbers[i] + " + " + numbers[j] + " = " + target);
-                    System.out.println("-----------------------");
                     found = true;
                 }
             }

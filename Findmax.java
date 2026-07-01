@@ -40,14 +40,11 @@ public class Findmax {
         System.out.println("Array Entered     : " + arrayToString(numbers));
         System.out.println("Maximum Value      : " + maxValue);
         System.out.println("Index of Maximum   : " + maxIndex);
-        System.out.println("--------------------");
 
         scanner.close();
     }
 
-    /**
-     * Utility method to format an array nicely for display.
-     */
+
     private static String arrayToString(int[] arr) {
         StringBuilder sb = new StringBuilder("[");
         for (int i = 0; i < arr.length; i++) {
