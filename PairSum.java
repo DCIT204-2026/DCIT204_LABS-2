@@ -17,6 +17,7 @@ public class PairSum {
             array[i] = scanner.nextInt();
         }
 
+     
         System.out.print("\nEnter the Target Sum: ");
         int target = scanner.nextInt();
 
