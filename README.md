@@ -1,186 +1,76 @@
-# DCIT 204 – Lab 2: Interactive Array Algorithms
+# DCIT 204 Lab 2: Interactive Array Algorithms
 
-## Objective
+This project contains two Java console programs that work with arrays.
 
-> **This assignment is due on Wednesday 1:10pm**
+## Files
 
-In this lab, you will build **interactive console applications** by implementing two fundamental array algorithms discussed in class:
+* `FindMax.java`: Finds the maximum value in an array and displays its index.
+* `PairSum.java`: Finds two numbers in an array whose sum is equal to a target value.
 
-* **Find Maximum Value**
-* **Pair Sum (Brute Force Search)**
+## FindMax.java
 
-Unlike previous examples where arrays and target values were hardcoded, this assignment requires your programs to collect all necessary input from the user using Java's `Scanner` class.
+This program asks the user to enter the size of an array and then enter the elements of the array. It then searches through the array to find the maximum value and its index.
 
-The goal is to strengthen your understanding of:
+### Time Complexity
 
-* User input handling
-* Arrays
-* Loops
-* Brute-force searching
-* Time complexity
-* Writing clean, readable Java code
+The time complexity is **O(n)** because the program goes through the array once to find the maximum value.
 
+## PairSum.java
 
----
+This program asks the user to enter the size of an array, the elements of the array, and a target sum. It then uses a brute force method with nested loops to check whether any two numbers in the array add up to the target sum.
 
-# Task 1: Interactive Find Maximum Algorithm
+### Time Complexity
 
-Write a Java program that finds the **largest value** in an array **and its index**.
+The time complexity is **O(n²)** because the program uses nested loops to compare each element with the other elements.
 
-## Requirements
-
-Your program must:
-
-1. Prompt the user to enter the number of elements in the array.
-2. Create an integer array of that size.
-3. Prompt the user to enter each array element one at a time.
-4. Search through the array to determine:
-
-   * The maximum value
-   * The index where the maximum value occurs
-5. Display the results in a clear and professional format.
-
----
-
----
-
-# Task 2: Interactive Pair Sum (Brute Force)
-
-Write a Java program that searches for **a unique pair of numbers** whose sum equals a target value.
-
-## Requirements
-
-Your program must:
-
-1. Prompt the user for the array size.
-2. Accept each array element from the user.
-3. Prompt the user to enter a **Target Sum**.
-4. Use the **Brute Force (Nested Loop)** algorithm to search for a matching pair.
-5. If a pair is found, display:
-
-   * Both indices
-   * Their values
-   * The equation
-6. If no pair exists, print an appropriate message.
-
----
-
----
-
-# 📂 Project Structure
-
-Your project should contain the following Java files:
-
-```text
-Lab2/
-│
-├── FindMax.java
-├── PairSum.java
-└── README.md
-```
-
----
-
-# Submission Instructions
-
-Follow the Git workflow below exactly.
-
----
-
-## Step 1 — Fork the Repository
-
-Fork the official repository:
-
-```text
-https://github.com/DCIT204-2026/DCIT204_LABS-2.git
-```
-
----
-
-## Step 2 — Clone Your Fork
+## How to Compile
 
 ```bash
-git clone <YOUR_FORK_URL>
+javac FindMax.java
+javac PairSum.java
 ```
 
----
+## How to Run
 
-## Step 3 — Create Your Branch
+```bash
+java FindMax
+java PairSum
+```
 
-Create a new branch using the format:
+## Example
+
+For `FindMax.java`, if the array is:
 
 ```text
-firstName_StudentId
+2 9 4 12 7
 ```
 
-Example:
-
-```bash
-git checkout -b john_10912345
-```
-
-**Branch Naming Format**
+The maximum value is:
 
 ```text
-firstname_studentID
+12
 ```
 
-Examples
+The index is:
 
 ```text
-joseph_11023456
-mary_10987654
-john_10876543
+3
 ```
 
----
+For `PairSum.java`, if the array is:
 
-## Step 4 — Complete the Assignment
-
-Implement both Java programs.
-
----
-
-## Step 5 — Commit Your Work
-
-```bash
-git add .
-git commit -m "Completed Lab 2 Array Algorithms"
+```text
+2 4 6 8 10
 ```
 
----
+and the target sum is:
 
-## Step 6 — Push Your Branch
-
-```bash
-git push origin firstName_StudentId
+```text
+14
 ```
 
-Example:
+One valid pair is:
 
-```bash
-git push origin john_10912345
+```text
+4 + 10 = 14
 ```
-
----
-
-
-# Learning Outcomes
-
-After completing this lab, you should be able to:
-
-* Work confidently with arrays.
-* Accept user input using `Scanner`.
-* Implement a linear search algorithm.
-* Implement a brute-force pair search.
-* Analyze algorithm time complexity.
-* Write clean, maintainable Java code.
-* Use Git and GitHub for version control.
-
----
-
-## Best of Luck!
-
-Take your time, write clean code, test your programs thoroughly, and remember:
-
-> **Correctness first, then readability, then efficiency.**
