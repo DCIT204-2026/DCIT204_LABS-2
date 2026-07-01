@@ -2,13 +2,20 @@
 import java.util.Arrays;
 import java.util.Scanner;
 
-class Findmax {
+class FindMax {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.print("What is the size of your array? ");
         int arraysize = scanner.nextInt();
         System.out.println();
+
+        if (arraysize <= 0) {
+            System.out.println("Array must have at least one element.");
+            scanner.close();
+            return;
+        }
+
         int arr[] = new int[arraysize];
 
         for (int i = 0; i < arraysize; i++) {
@@ -16,7 +23,7 @@ class Findmax {
             arr[i] = scanner.nextInt();
         }
         int max = arr[0];
-        int index = 0;
+        int index = 1;
         for (int j = 0; j < arraysize; j++) {
             if (arr[j] > max) {
                 max = arr[j];
@@ -29,6 +36,8 @@ class Findmax {
         System.out.println(Arrays.toString(arr));
         System.out.println("Max number is: " + max);
         System.out.println("Element number: " + index);
+
+        scanner.close();
 
     }
 }
