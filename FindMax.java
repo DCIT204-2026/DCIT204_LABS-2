@@ -26,12 +26,11 @@ public class FindMax {
             while (!scanner.hasNextInt()) {
                 System.out.println("Invalid input. Please enter an integer.");
                 System.out.print("Enter element at index " + i + ": ");
-                scanner.next(); // discard non-integer input
+                scanner.next();
             }
             numbers[i] = scanner.nextInt();
         }
         
-        // Search through the array to determine the maximum value and its index
         int max = numbers[0];
         int maxIndex = 0;
         
@@ -42,7 +41,6 @@ public class FindMax {
             }
         }
         
-        // Display results in a clear, professional format
         System.out.println("\n==================================");
         System.out.println("        FIND MAXIMUM RESULTS      ");
         System.out.println("==================================");

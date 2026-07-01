@@ -26,7 +26,7 @@ public class PairSum {
             while (!scanner.hasNextInt()) {
                 System.out.println("Invalid input. Please enter an integer.");
                 System.out.print("Enter element at index " + i + ": ");
-                scanner.next(); // discard non-integer input
+                scanner.next();
             }
             numbers[i] = scanner.nextInt();
         }
@@ -35,16 +35,14 @@ public class PairSum {
         while (!scanner.hasNextInt()) {
             System.out.println("Invalid input. Please enter a valid integer for the target sum.");
             System.out.print("Enter the Target Sum: ");
-            scanner.next(); // discard non-integer input
+            scanner.next();
         }
         int targetSum = scanner.nextInt();
         
-        // Brute Force (Nested Loop) Search
         boolean pairFound = false;
         int index1 = -1;
         int index2 = -1;
         
-        // Loop through all unique pairs
         for (int i = 0; i < size; i++) {
             for (int j = i + 1; j < size; j++) {
                 if (numbers[i] + numbers[j] == targetSum) {
@@ -59,7 +57,6 @@ public class PairSum {
             }
         }
         
-        // Display Results
         System.out.println("\n==================================");
         System.out.println("         PAIR SUM RESULTS         ");
         System.out.println("==================================");
