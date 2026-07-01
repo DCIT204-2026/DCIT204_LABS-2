@@ -1,19 +1,19 @@
-import java.util.scanner;
+import java.util.Scanner;
 
 public class FindMax{
     public static void main(String[] args){
     Scanner scanner = new Scanner(System.in);
         //Get the elements in the array from user
-    System.out.println("Enter the elements:");
+    System.out.println("Enter the number of elements:");
      int size = scanner.nextInt();
 
     //Create and populate the array
-        int[] array = new int[size];
-         System.out.println("Enter" + size + "integer(s) one at a time");
+        int[] arr = new int[size];
+         System.out.println("Enter " + size + " integer(s) one at a time.");
 
-         for(i=0; i < size; i++){
+         for(int i=0; i < size; i++){
              System.out.println("Element [" + i +"]: ");
-             array[i] = scanner.nextInt();
+             arr[i] = scanner.nextInt();
          }
 
         //Getting Max and Index
@@ -27,9 +27,9 @@ public class FindMax{
          }
          //Display results
         System.out.println("\n==========Results==========");
-         System.out.println("Maximum Value" + maxValue);
-        System.out.println("Found at Index:" + maxIndex);
-        System.out.println("==================");
+         System.out.println("Maximum Value " + maxValue);
+        System.out.println("Found at Index: " + maxIndex);
+        System.out.println("=============================");
 
         scanner.close();
     }
