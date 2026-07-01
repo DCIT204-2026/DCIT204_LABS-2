@@ -1,9 +1,9 @@
 # DCIT 204 Lab 2
 
 ## Student
-Name: MESSIAH ASIEDU
+Name: ALI KASULE
 
-Student ID: 22392636
+Student ID: 22272172
 
 ## Programs
 
